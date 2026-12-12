@@ -22,7 +22,7 @@ Information Technology / Computer Science student focused on backend engineering
 
 ## About me
 
-I am based in Ho Chi Minh City, Vietnam (`[Your University Name]`, expected graduation `[2027]`, GPA `[X.XX/4.00]`). I am seeking an **AI Engineer Intern** role where I can contribute to RAG pipelines, Multi-Agent systems, FastAPI backend services, evaluation tooling, and containerized deployment.
+I am currently studying at **Ho Chi Minh City University of Transport** (expected graduation **[2027]**). I am seeking an **AI Engineer Intern** role where I can contribute to RAG pipelines, Multi-Agent systems, FastAPI backend services, evaluation tooling, and containerized deployment.
 
 ## Contact
 
@@ -30,4 +30,4 @@ I am based in Ho Chi Minh City, Vietnam (`[Your University Name]`, expected grad
 - GitHub: [catvansy](https://github.com/catvansy)
 - Location: Ho Chi Minh City, Vietnam
 
-> Scope note: Metrics for the IDP project distinguish between the 18-sample offline benchmark (`LLM_PROVIDER=demo`) and the V2 full-stack test suite (`102 passed`). The Multi-Agent Support Triage project is currently at the specification stage (`In Progress`) and contains no fabricated benchmark metrics. Update the `[University / GPA]` placeholders above before final job applications.
+> Scope note: Metrics for the IDP project distinguish between the 18-sample offline benchmark (`LLM_PROVIDER=demo`) and the V2 full-stack test suite (`102 passed`). The Multi-Agent Support Triage project is currently at the specification stage (`In Progress`) and contains no fabricated benchmark metrics.
