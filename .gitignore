@@ -18,3 +18,8 @@ Thumbs.db
 __pycache__/
 *.py[cod]
 .venv/
+
+# Keep local editable CV sources & T3 icon out of GitHub repo
+cv/
+assets/icon.svg
+

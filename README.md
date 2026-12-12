@@ -5,7 +5,6 @@ Information Technology / Computer Science student focused on backend engineering
 ## Documents
 
 - [Download CV (PDF)](assets/CV_AI_Engineer_Intern.pdf)
-- Editable CV sources (Word, HTML, LaTeX): [`cv/`](cv/README.md)
 
 ## Featured work
 
