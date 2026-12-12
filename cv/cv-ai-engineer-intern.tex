@@ -1,0 +1,104 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[top=1.05cm, bottom=1.05cm, left=1.4cm, right=1.4cm]{geometry}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage[hidelinks]{hyperref}
+
+\definecolor{navy}{HTML}{233B54}
+\definecolor{muted}{HTML}{3B4A59}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+\titleformat{\section}
+  {\color{navy}\bfseries\normalsize\uppercase}
+  {}
+  {0em}
+  {}
+  [\color{navy}\titlerule]
+\titlespacing*{\section}{0pt}{6.5pt}{3.5pt}
+
+\setlist[itemize]{leftmargin=1.2em, itemsep=1.3pt, topsep=2pt, parsep=0pt}
+
+\begin{document}
+
+%-------------------- HEADER --------------------
+\noindent
+\begin{minipage}[t]{0.16\textwidth}
+  \vspace{0pt}
+  % Thay dong fbox ben duoi bang: \includegraphics[width=2.5cm,height=3.3cm,keepaspectratio]{your-photo.jpg}
+  \fbox{\parbox[c][3.2cm][c]{2.3cm}{\centering\scriptsize\color{muted} Photo 3x4}}
+\end{minipage}
+\hfill
+\begin{minipage}[t]{0.81\textwidth}
+  \vspace{0pt}
+  {\LARGE \color{navy} \MakeUppercase{Cat Van Sy}} \\[2pt]
+  {\normalsize \color{muted} AI ENGINEER INTERN} \\[6pt]
+  \begin{tabular}{@{}ll@{}}
+    \textbf{Phone:}     & [0xxx xxx xxx] \\
+    \textbf{Email:}     & \href{mailto:catvansy@gmail.com}{catvansy@gmail.com} \\
+    \textbf{Portfolio:} & \href{https://github.com/catvansy/portfolio}{github.com/catvansy/portfolio} \\
+    \textbf{Address:}   & Ho Chi Minh City, Vietnam \\
+  \end{tabular}
+\end{minipage}
+
+%-------------------- PROFILE --------------------
+\section{Profile}
+[Third/Fourth]-year Information Technology / Computer Science student focused on building reliable LLM applications, RAG pipelines, and Multi-Agent workflows with Python and FastAPI. Hands-on experience in document parsing, structured JSON extraction, deterministic math validation, automated evaluation, and containerized deployment with Docker. Seeking an AI Engineer Intern role to contribute to production-oriented AI modules.
+
+%-------------------- EDUCATION --------------------
+\section{Education}
+\textbf{[Your University Name]} \hfill \textbf{Expected Graduation: [2027]} \\
+\textit{B.Eng. / B.Sc. in [Information Technology / Computer Science] — GPA: [X.XX/4.00]} \\
+\textit{Relevant coursework:} Data Structures \& Algorithms, Database Systems, Object-Oriented Programming, Software Engineering, Computer Networks, Machine Learning.
+
+%-------------------- TECHNICAL SKILLS --------------------
+\section{Technical Skills}
+\begin{tabularx}{\textwidth}{@{}p{3.4cm}X@{}}
+\textbf{Programming}       & Python, SQL, TypeScript, Linux, Shell Scripting, Git / GitHub PR Workflows \\
+\textbf{Backend \& APIs}   & FastAPI, Pydantic, SQLAlchemy, Alembic, PostgreSQL / SQLite, Pytest \\
+\textbf{AI \& LLM Systems} & Google Gemini API, Ollama / OpenAI-Compatible APIs, Structured Output, RAG \& Qdrant (In Progress) \\
+\textbf{Data \& Evaluation}& Document Parsing (PDF / Markdown / Images), Pillow Preprocessing, Deterministic Validation, CSV \& Excel Reporting \\
+\textbf{Frontend \& DevOps}& React, Vite, Tailwind CSS, Docker, Docker Compose, Structured JSON Logging \\
+\end{tabularx}
+
+%-------------------- SELECTED PROJECTS --------------------
+\section{Selected AI/ML Projects}
+
+\textbf{Intelligent Document Processing (IDP) \& Math Validator Platform} \hfill \textbf{12/2026} \\
+\textit{Python, FastAPI, Pydantic, PyPDF, Pillow, Gemini / Ollama API, PostgreSQL, React, Docker}
+\begin{itemize}
+  \item Built a FastAPI + Pydantic backend that parses invoices and quotations (text, digital/scanned PDF, and photos with Pillow EXIF normalization) across Gemini, OpenAI-compatible/Ollama, and offline demo providers.
+  \item Implemented currency-aware arithmetic and \texttt{YYYY-MM-DD} validation with a single-step self-correction pass, flagging defective source documents with \textbf{needs\_human\_review} rather than altering totals.
+  \item Extended into a V2 workflow featuring a Zalo Group Bot (webhook/polling, 3-tier dHash deduplication), Alembic-migrated storage, a React/Vite review dashboard, and 3-sheet Excel export; backed by \textbf{102 passing pytest tests}.
+  \item Evaluated on an \textbf{18-sample} VN/EN benchmark (offline demo harness), raising anomaly/review detection accuracy from \textbf{66.7\%} (baseline) to \textbf{100.0\%} with CSV reporting.
+\end{itemize}
+
+\vspace{3pt}
+\textbf{Multi-Agent Customer Support Triage \& Policy RAG (In Progress)} \hfill \textbf{12/2026 -- Present} \\
+\textit{Python, FastAPI, Qdrant, Embeddings, Multi-Agent Workflow, Docker Compose}
+\begin{itemize}
+  \item Designing a 3-agent pipeline (\textbf{Triage Router}, \textbf{Policy RAG \& Order Tool Agent}, and \textbf{Responder \& Escalation Guard}) with fast-path routing for simple FAQs and Qdrant similarity-threshold gating.
+  \item Implementing read-only order lookup tools, deterministic escalation rules for high-value refunds or missing order IDs, and an evaluation harness for triage accuracy and RAG Recall@3.
+\end{itemize}
+
+%-------------------- EXPERIENCE --------------------
+\section{Relevant Experience \& Activities}
+\textbf{[Role / Team Project — e.g., Full-Stack Web \& Real-Time Chat Projects]} \hfill \textbf{[MM/2024 -- Present]}
+\begin{itemize}
+  \item {[Collaborated on team software engineering projects using Git branches, SQL databases, and backend APIs; e.g., built real-time WebSocket chat and e-learning web applications.]}
+\end{itemize}
+
+%-------------------- LANGUAGES --------------------
+\section{Languages}
+\textbf{Vietnamese:} Native \hspace{1.8cm} \textbf{English:} Working proficiency in technical reading and engineering communication
+
+\end{document}
