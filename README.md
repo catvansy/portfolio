@@ -10,8 +10,8 @@ Information Technology / Computer Science student focused on backend engineering
 
 | Project | Period | Focus | Selected result |
 | --- | --- | --- | --- |
-| [Intelligent Document Processing (IDP) & Math Validator API](case-studies/document-idp-validator.md) | Dec 2026 | FastAPI, Pydantic, Gemini/Ollama, deterministic validation, Zalo Bot + Web Dashboard, PostgreSQL/SQLite, Docker | **102** automated tests passing; **100.0%** anomaly detection vs. **66.7%** baseline on 18-sample offline eval; V2 accounting dashboard & 3-sheet Excel export |
-| [Multi-Agent Customer Support Triage & Policy RAG](case-studies/support-triage-multi-agent.md) | Dec 2026 | 3-agent orchestration, Qdrant RAG (`Cosine` + keyword bonus), `order_lookup` tool, 5 escalation guardrails, React console, Docker Compose | **16** tests passing; **100.0%** classification, **RAG Recall@3**, and **Guardrail F1** vs. **75.0% / 0.0% / 26.7%** baseline on 28-ticket `demo + Qdrant` eval |
+| [Intelligent Document Processing (IDP) & Math Validator API](case-studies/document-idp-validator.md) | Dec 2026 | FastAPI, Pydantic, Gemini/Ollama, deterministic validation, Zalo Bot + Web Dashboard, PostgreSQL/SQLite, Docker | **102** automated tests passing; **100.0%** anomaly detection vs. **66.7%** baseline on 18-sample benchmark; V2 accounting dashboard & 3-sheet Excel export |
+| [Multi-Agent Customer Support Triage & Policy RAG](case-studies/support-triage-multi-agent.md) | Dec 2026 | Explicit 3-agent orchestrator, Hybrid Qdrant RAG (`Cosine` + keyword bonus), `order_lookup` tool, 4 guardrail rules, 5-tab React console, Docker Compose | **16** tests passing; **100.0%** classification, **RAG Recall@3**, and **Guardrail F1** vs. **75.0% / 0.0% / 26.7%** baseline on 28-ticket Qdrant evaluation |
 
 ## Technical focus
 
@@ -30,4 +30,4 @@ I am currently studying at **Ho Chi Minh City University of Transport** (expecte
 - GitHub: [catvansy](https://github.com/catvansy)
 - Location: Ho Chi Minh City, Vietnam
 
-> Scope note: Benchmark metrics distinguish between the 18-sample offline harness (`LLM_PROVIDER=demo`) for IDP and the 28-ticket `demo + in-memory Qdrant` harness for Support Triage, alongside full-stack `pytest` suites (`102` and `16` passing tests).
+> Scope note: Benchmark metrics reflect automated evaluation suites (18-sample invoice harness for IDP and 28-ticket in-memory Qdrant harness for Support Triage) using deterministic test pipelines alongside full-stack `pytest` suites (`102` and `16` passing tests).
