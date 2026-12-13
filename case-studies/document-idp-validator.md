@@ -1,6 +1,6 @@
 # Intelligent Document Processing (IDP) & Math Validator API
 
-**Period:** December 2026  
+**Period:** May 2026 – August 2026  
 **Repository:** [catvansy/intelligent-document-processing](https://github.com/catvansy/intelligent-document-processing) *(private repo — source available upon request)*  
 **Focus:** Document parsing, structured JSON extraction, deterministic math/date validation, V2 Zalo Bot + Web Review Dashboard + Excel export  
 **Stack:** Python, FastAPI, Pydantic, PyPDF, Pillow, SQLAlchemy, Alembic, PostgreSQL / SQLite, React 19, Vite, TypeScript, Tailwind CSS, `openpyxl`, Docker Compose

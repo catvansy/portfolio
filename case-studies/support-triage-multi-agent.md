@@ -1,6 +1,6 @@
 # Multi-Agent Customer Support Triage & Policy RAG
 
-**Period:** December 2026  
+**Period:** August 2026 – November 2026  
 **Repository:** [catvansy/support-triage-multi](https://github.com/catvansy/support-triage-multi) *(private repo — source available upon request)*  
 **Focus:** Explicit 3-agent state orchestration, Hybrid Qdrant RAG (`Cosine` + domain synonym keyword bonus), read-only tool calling, deterministic escalation guardrails, multi-turn Human-in-the-Loop console  
 **Stack:** Python 3.12, FastAPI, Pydantic, Qdrant, SQLite, Google Gemini / OpenAI-Compatible (Ollama) API, React 19, TypeScript, Vite, Tailwind CSS v4, Pytest, Docker Compose

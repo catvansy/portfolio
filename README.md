@@ -10,8 +10,8 @@ Information Technology / Computer Science student focused on backend engineering
 
 | Project | Period | Focus | Selected result |
 | --- | --- | --- | --- |
-| [Intelligent Document Processing (IDP) & Math Validator API](case-studies/document-idp-validator.md) | Dec 2026 | FastAPI, Pydantic, Gemini/Ollama, deterministic validation, Zalo Bot + Web Dashboard, PostgreSQL/SQLite, Docker | **102** automated tests passing; **100.0%** anomaly detection vs. **66.7%** baseline on 18-sample benchmark; V2 accounting dashboard & 3-sheet Excel export |
-| [Multi-Agent Customer Support Triage & Policy RAG](case-studies/support-triage-multi-agent.md) | Dec 2026 | Explicit 3-agent orchestrator, Hybrid Qdrant RAG (`Cosine` + keyword bonus), `order_lookup` tool, 4 guardrail rules, 5-tab React console, Docker Compose | **16** tests passing; **100.0%** classification, **RAG Recall@3**, and **Guardrail F1** vs. **75.0% / 0.0% / 26.7%** baseline on 28-ticket Qdrant evaluation |
+| [Intelligent Document Processing (IDP) & Math Validator API](case-studies/document-idp-validator.md) | May–Aug 2026 | FastAPI, Pydantic, Gemini/Ollama, deterministic validation, Zalo Bot + Web Dashboard, PostgreSQL/SQLite, Docker | **102** automated tests passing; **100.0%** anomaly detection vs. **66.7%** baseline on 18-sample benchmark; V2 accounting dashboard & 3-sheet Excel export |
+| [Multi-Agent Customer Support Triage & Policy RAG](case-studies/support-triage-multi-agent.md) | Aug–Nov 2026 | Explicit 3-agent orchestrator, Hybrid Qdrant RAG (`Cosine` + keyword bonus), `order_lookup` tool, 4 guardrail rules, 5-tab React console, Docker Compose | **16** tests passing; **100.0%** classification, **RAG Recall@3**, and **Guardrail F1** vs. **75.0% / 0.0% / 26.7%** baseline on 28-ticket Qdrant evaluation |
 
 ## Technical focus
 
