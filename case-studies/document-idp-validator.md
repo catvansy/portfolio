@@ -13,11 +13,11 @@ Unstructured invoices and quotations (PDFs, Markdown text, and receipt images fr
 
 - **Multi-Format Input:** Supports plain text, Markdown, digital PDFs (`pypdf`), scanned PDFs, and images (`.png`, `.jpg`, `.jpeg`, `.webp` preprocessed via Pillow with EXIF transpose and magic-byte sniffing).
 - **LLM Provider Adapter:** Uniform interface supporting Google Gemini (`gemini-3.5-flash-lite` with `503` fallback and Interactions API support), OpenAI-compatible endpoints (including local Ollama), and a deterministic offline `demo` mode for CI/CD testing.
-- **V2 Persistence & Channel Workflow:** Integrates a Zalo Group Bot (webhook + CLI polling, sender traceability, SHA-256 + 3-tier dHash deduplication), PostgreSQL/SQLite storage via SQLAlchemy + Alembic migrations, and a React/Vite/Tailwind review dashboard.
+- **V2 Persistence & Channel Workflow:** Integrates a Zalo Group Bot (webhook + CLI polling, sender traceability, and 3-tier duplicate detection using SHA-256 file hashing, perceptual 64-bit dHash, and invoice-field matching), PostgreSQL/SQLite storage via SQLAlchemy + Alembic migrations, and a React/Vite/Tailwind review dashboard.
 
 ## Architecture & workflow
 
-1. **Ingestion & Deduplication:** Accepts uploads via FastAPI (`/extract/text`, `/extract/file`) or Zalo Group Bot messages; deduplicates identical/near-duplicate receipts with SHA-256 and perceptual dHash.
+1. **Ingestion & Deduplication:** Accepts uploads via FastAPI (`/extract/text`, `/extract/file`) or Zalo Group Bot messages; deduplicates identical, re-compressed, and duplicate business invoices using SHA-256, perceptual dHash (Hamming distance), and vendor/invoice-field checks.
 2. **Verbatim LLM Extraction:** Prompts the model at `temperature=0` to transcribe printed numbers verbatim into strict Pydantic schemas rather than silently altering totals.
 3. **Deterministic Math & Date Validator:** Checks required fields, strict `YYYY-MM-DD` dates, line-item math (`quantity * unit_price == line_total`), subtotal consistency, and grand total (`base + tax == total`) with currency-aware tolerances (`1.0` for `VND`/`JPY`/`KRW`; `0.02` for decimal currencies).
 4. **Targeted Self-Correction & Escalation:** On validation failure, runs at most 1 targeted LLM re-check with exact error details; persistent discrepancies are flagged `needs_human_review = true`.
